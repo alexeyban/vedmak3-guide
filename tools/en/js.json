@@ -1,0 +1,21 @@
+{
+"replace(/ё/g, 'е')":"replace(/[’‘]/g, \"'\").normalize('NFD').replace(/[\\u0300-\\u036f]/g, '')",
+"'w3-last'":"'w3-last-en'",
+"`Пройдено ${n} из ${s.dataset.n}`":"`${n} of ${s.dataset.n} completed`",
+"'Вы остановились здесь: '":"'You left off here: '",
+"'Закрыть'":"'Close'","'Задание, персонаж, место, предмет'":"'Quest, character, place, item'","'Поиск по руководству'":"'Search the guide'",
+"'Введите хотя бы две буквы.'":"'Type at least two letters.'","`Страниц: ${hits.length}`":"`Pages: ${hits.length}`","', показаны первые 40'":"', showing the first 40'",
+"'Ничего не нашлось. Попробуйте другое слово или его начало.'":"'Nothing found. Try another word or just its beginning.'","'Загружаю указатель…'":"'Loading the index…'",
+"'Не удалось загрузить data/search.js. Проверьте, что папка сайта скопирована целиком.'":"'Could not load data/search.js. Check that the whole site folder was copied.'",
+"'Сюжетные задания'":"'Main quests'","'Дополнительные задания'":"'Secondary quests'","'Ведьмачьи заказы'":"'Witcher contracts'","'Сокровища'":"'Treasure'","'Снаряжение'":"'Gear'","'Карты для гвинта'":"'Gwent cards'","'Прочее'":"'Other'","'Места Силы'":"'Places of Power'","'Номера с карт руководства'":"'Numbers from the guide maps'","'Указатели'":"'Signposts'","'Указатель'":"'Signpost'",
+"'Приблизить'":"'Zoom in'","'Отдалить'":"'Zoom out'","'Области'":"'Regions'","'Карты мест'":"'Local maps'","`, уровень ${lv}`":"`, level ${lv}`","'Открыть прохождение'":"'Open walkthrough'","'Снимок карты из руководства'":"'Map screenshot from the guide'","'Подписи в руководстве нет'":"'No caption in the guide'","'Упоминается в заданиях:'":"'Mentioned in:'",
+"`№ ${n}, карта «${D.plans[plan].t}»`":"`No. ${n} on the map \"${D.plans[plan].t}\"`","'Место Силы'":"'Place of Power'","'Все Места Силы области'":"'All Places of Power in this region'","`На карте: ${L0.length}`":"`On the map: ${L0.length}`",
+"'Ничего не подходит. Включите больше слоёв или сократите запрос.'":"'Nothing matches. Turn on more layers or shorten the search.'","'без подписи'":"'no caption'","`№ ${n}, ${D.plans[pl].t}`":"`No. ${n}, ${D.plans[pl].t}`","`ур. ${p[7]}, `":"`lvl ${p[7]}, `",
+"'Место Силы: '":"'Place of Power: '","/Улучшает(?: знак)? (\\S+?)[. ]/":"/\\b(Quen|Axii|Igni|Aard|Yrden)\\b/",
+"'Сюжет'":"'Main'","'Дополнительное'":"'Secondary'","'Заказ'":"'Contract'","'ru'":"'en'","`Показано: ${L.length}. Пройдено всего: ${QUESTS.filter(q => done[q[1]]).length} из ${QUESTS.length}.`":"`Showing ${L.length}. Completed in total: ${QUESTS.filter(q => done[q[1]]).length} of ${QUESTS.length}.`",
+"'Пройдено: '":"'Completed: '","'Показать'":"'Show'","'Пройдено'":"'Completed'",
+"`Показано: ${L}. Собрано ${CARDS.filter(c => got[id(c)]).length} из ${CARDS.length}.`":"`Showing ${L}. Collected ${CARDS.filter(c => got[id(c)]).length} of ${CARDS.length}.`",
+"`Сила ${c[3]}. `":"`Strength ${c[3]}. `","`${c[2]}. ${num}В игре: ${c[4]}. ${c[0]}`":"`${num}Copies in game: ${c[4]}. ${c[0]}`","'Собрана'":"'Collected'",
+"id = c => c[1] + '|' + c[2] + '|' + c[0]":"id = c => c[8]",
+"'img/'":"'../img/'","`tiles/":"`../tiles/"
+}

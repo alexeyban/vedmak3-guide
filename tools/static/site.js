@@ -6,6 +6,9 @@ const paintDone = () => document.querySelectorAll('li[data-q]').forEach(l => l.c
 const el = (t, p = {}, ...c) => { const e = Object.assign(document.createElement(t), p); e.append(...c); return e; };
 const norm = s => s.toLowerCase().replace(/ё/g, 'е');
 const findBtn = document.getElementById('find'), ROOT = findBtn.dataset.root;
+/* the language link keeps the place on the map */
+const lang = document.querySelector('.lang'), langTo = lang?.getAttribute('href');
+if (document.getElementById('map')) lang.onclick = () => { lang.href = langTo + location.hash; };
 paintDone();
 const box = document.getElementById('done');
 if (box) { box.checked = !!done[box.dataset.q]; box.onchange = () => setDone(box.dataset.q, box.checked); }
