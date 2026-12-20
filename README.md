@@ -11,7 +11,9 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=2072242349
 
 ## Как открыть
 
-Откройте `site/index.html` в браузере. Сервер и интернет не нужны. Чтобы перенести сайт, копируйте папку `site` целиком.
+Сайт онлайн: https://alexeyban.github.io/vedmak3-guide/
+
+Без интернета: откройте `site/index.html` в браузере. Сервер не нужен. Чтобы перенести сайт, копируйте папку `site` целиком.
 
 ## Пересборка
 
